@@ -15,7 +15,7 @@ app.add_middleware(
     allow_methods=["GET"], allow_headers=["*"],
 )
 
-# кэш: {(class, date_str): (ts, payload)}
+# кэш: {(class, date_str): (ts, payload)}!
 _cache: dict = {}
 CACHE_TTL = 15 * 60  # 15 минут
 

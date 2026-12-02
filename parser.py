@@ -3,7 +3,7 @@ import re
 from datetime import datetime, time, timedelta
 from urllib.parse import urlencode
 from urllib.request import urlopen, Request
-
+#s
 SPREADSHEET_ID = "1xzpX5Gq6y6-f2HpEIo5TtS1loRUcZwPEVSNh7-VhWQU"
 WEEKDAY_MAP = {0: "понедельник", 1: "вторник", 2: "среда",
                3: "четверг", 4: "пятница", 5: None, 6: None}
